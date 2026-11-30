@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080706">
+  <title>إسلام | حكاية أخويا</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <div class="loader-emblem">إ</div>
+    <div class="loader-line"><span></span></div>
+    <p>حكاية تستحق أن تُروى</p>
+  </div>
+
+  <div class="grain"></div>
+  <div class="vignette"></div>
+
+  <header class="topbar">
+    <a href="#start" class="monogram">إ<span>.</span></a>
+    <div class="topbar-label">حكاية أخويا · حكاية إسلام</div>
+    <div class="scene-counter"><span id="sceneNumber">01</span><i>/</i>05</div>
+  </header>
+
+  <div class="progress"><span id="progressBar"></span></div>
+
+  <main>
+
+    <!-- المشهد الأول -->
+    <section class="scene opening" id="start">
+      <div class="opening-light"></div>
+      <div class="opening-image">
+        <img src="eslam.jpeg" alt="إسلام">
+      </div>
+      <div class="opening-shade"></div>
+
+      <div class="opening-content">
+        <span class="kicker reveal">إِلَى أَخِي... وَإِلَى صَاحِبِ الْحَكَايَة</span>
+        <h1 class="opening-title reveal">
+          في ناس<br>
+          <span>وجودها</span><br>
+          نعمة.
+        </h1>
+        <p class="opening-text reveal">
+          ودي حكاية واحد من الناس دي...
+        </p>
+        <a href="#card-scene" class="enter-link reveal">
+          <span>ابدأ الحكاية</span>
+          <b>↓</b>
+        </a>
+      </div>
+
+      <div class="side-note">حكاية من القلب</div>
+      <div class="scene-label">01 — البداية</div>
+    </section>
+
+    <!-- المشهد الثاني: البطاقة القابلة للسحب -->
+    <section class="scene card-scene" id="card-scene">
+      <div class="scene-glow"></div>
+
+      <div class="card-heading reveal">
+        <span class="kicker">مش مجرد صورة</span>
+        <h2>دي صورة<br><span>أخويا.</span></h2>
+        <p>امسك البطاقة واسحبها... وجرب ترميها.</p>
+      </div>
+
+      <div class="drag-stage">
+        <div class="drag-hint" id="dragHint">
+          <span class="hand-icon">↔</span>
+          <span>اسحب البطاقة بإيدك</span>
+        </div>
+
+        <div class="photo-card" id="photoCard">
+          <div class="card-top">
+            <span>شخص غالي</span>
+            <span class="card-star">✦</span>
+          </div>
+
+          <div class="card-photo">
+            <img src="eslam.jpeg" alt="إسلام">
+            <div class="card-photo-shade"></div>
+            <span class="photo-stamp">ONE OF ONE</span>
+          </div>
+
+          <div class="card-bottom">
+            <div>
+              <span class="card-small">أخويا وصاحبي</span>
+              <h3>إسلام</h3>
+            </div>
+            <span class="card-symbol">إ</span>
+          </div>
+          <div class="card-edge"></div>
+        </div>
+
+        <p class="drag-instruction">اسحب يمين أو شمال أو لفوق... وسيب البطاقة</p>
+      </div>
+
+      <div class="scene-label">02 — ذكرى خاصة</div>
+    </section>
+
+    <!-- المشهد الثالث -->
+    <section class="scene brother-scene" id="brother">
+      <div class="brother-photo">
+        <img src="eslam.jpeg" alt="إسلام">
+      </div>
+      <div class="brother-overlay"></div>
+
+      <div class="brother-content reveal">
+        <span class="kicker">الفصل التاني · الأخوّة</span>
+        <h2>مش كل أخ<br>بيبقى <span>سند.</span></h2>
+        <p>
+          بس إنت من الناس اللي وجودها بيفرق.
+          أخويا اللي أفتخر بيه، واللي أتمنى أشوفه
+          دايمًا في أحسن حال.
+        </p>
+      </div>
+
+      <div class="scene-label">03 — أخويا وسندي</div>
+    </section>
+
+    <!-- المشهد الرابع -->
+    <section class="scene words-scene" id="words">
+      <div class="words-glow"></div>
+      <div class="words-content">
+        <span class="kicker reveal">كلام يمكن متقالش كفاية</span>
+
+        <div class="word-line reveal">
+          <span class="word-number">01</span>
+          <h2>جدع.</h2>
+        </div>
+        <div class="word-line reveal">
+          <span class="word-number">02</span>
+          <h2>أصيل.</h2>
+        </div>
+        <div class="word-line reveal">
+          <span class="word-number">03</span>
+          <h2>غالي.</h2>
+        </div>
+
+        <p class="words-footer reveal">
+          ومهما اتقال... إنت عندي أغلى من الكلام.
+        </p>
+      </div>
+      <div class="scene-label">04 — صفات من القلب</div>
+    </section>
+
+    <!-- المشهد الخامس -->
+    <section class="scene finale" id="finale">
+      <div class="finale-photo">
+        <img src="eslam.jpeg" alt="إسلام">
+      </div>
+      <div class="finale-shade"></div>
+      <div class="finale-content">
+        <span class="kicker reveal">آخر مشهد... وأهم كلام</span>
+        <h2 class="finale-title reveal">إسلام<span>.</span></h2>
+        <p class="finale-subtitle reveal">أخويا... وفخر ليا.</p>
+
+        <div class="finale-divider reveal"></div>
+
+        <p class="finale-message reveal">
+          ربنا يفرّح قلبك، ويكتبلك الخير في كل خطوة،
+          ويحققلك كل اللي نفسك فيه.
+          <br>
+          وتفضل دايمًا ناجح ومبسوط،
+          وعارف إن ليك أخ بيحبك وبيفتخر بيك.
+        </p>
+
+        <p class="signature reveal">من أخوك... بكل الحب.</p>
+
+        <button class="replay-button" id="replayButton">
+          <span>نعيش الحكاية من الأول</span>
+          <b>↻</b>
+        </button>
+      </div>
+      <div class="scene-label">05 — من القلب</div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
